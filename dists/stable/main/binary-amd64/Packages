@@ -1,19 +1,20 @@
 Package: incus-spawn
-Version: 0.6.1
+Version: 0.6.2
 Architecture: amd64
 Maintainer: Sanne Grinovero <sanne@commonhaus.dev>
 Depends: openssl, openssh-client
 Recommends: incus, btrfs-progs, psmisc
-Filename: pool/stable/incus-spawn_0.6.1_amd64.deb
-Size: 30860230
-MD5sum: a592f70d4564aabd39826462b1477264
-SHA1: 5e2fc4ff23a576e42562e3fdb66af1304bbb1aa7
-SHA256: a0bc58ffc64f0d4d3b25ca6966f0f0e85d23d34506e0a58eebe38e6f30ef91b5
+Filename: pool/stable/incus-spawn_0.6.2_amd64.deb
+Size: 31069362
+MD5sum: 957b380ff17788ee9f8be9a69c9d28d3
+SHA1: 8d9bfc1a58aa50c09bf40df4e16587881c129b7c
+SHA256: 2df3ae7cbda430a076c9d82e933d2ca872f32c4f95b859d6fa143feaf2bc426f
 Section: devel
 Priority: optional
-Homepage: https://github.com/Sanne/incus-spawn
-Description: CLI tool for managing isolated Incus development environments
- incus-spawn (isx) creates isolated Linux development environments using
- Incus system containers with copy-on-write branching, a MITM TLS proxy
- for credential isolation, and an interactive TUI.
+Homepage: https://isx.run
+Description: Safe sandboxes for AI coding agents
+ isx gives each AI coding agent a Linux machine of its own: an Incus system
+ container or a KVM virtual machine, branched instantly from a template.
+ A proxy on the host adds the agent's credentials to its requests, so the
+ machine holds none. Everything runs on your own computer.
 
