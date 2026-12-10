@@ -1,14 +1,14 @@
 Package: incus-spawn
-Version: 0.6.3
+Version: 0.6.4
 Architecture: arm64
 Maintainer: Sanne Grinovero <sanne@commonhaus.dev>
 Depends: openssl, openssh-client
 Recommends: incus, btrfs-progs, psmisc
-Filename: pool/stable/incus-spawn_0.6.3_arm64.deb
-Size: 27916084
-MD5sum: e52a4961932e9f39431460918de9f833
-SHA1: e8eb3519d98ac963cb18a6a75c2f45e6f0d85501
-SHA256: b790753c68b92feda9af3d1a6ac787db96e5ae1db09ffd71a7f2b01b8069a768
+Filename: pool/stable/incus-spawn_0.6.4_arm64.deb
+Size: 28040734
+MD5sum: cf8c5903b7496d7df3f64bc38ac7a00e
+SHA1: 2b4b1d7c7ccf035966e1d5ba904822cae44019a6
+SHA256: 24f980fc8f4134e30d241101d096d5ddd4a2c3c9c39c57e6b287233f1faac066
 Section: devel
 Priority: optional
 Homepage: https://isx.run
